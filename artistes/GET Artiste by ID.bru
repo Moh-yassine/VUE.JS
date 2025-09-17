@@ -1,0 +1,37 @@
+meta {
+  name: Get Artiste by ID
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3000/api/artistes/1
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Response is an object", function() {
+    expect(res.getBody()).to.be.an('object');
+  });
+  
+  test("Artiste has correct ID", function() {
+    const body = res.getBody();
+    expect(body.id).to.equal(1);
+  });
+  
+  test("Artiste has all required fields", function() {
+    const body = res.getBody();
+    expect(body).to.have.property('nom');
+    expect(body).to.have.property('genre');
+    expect(body).to.have.property('biographie');
+  });
+}

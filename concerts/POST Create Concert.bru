@@ -1,0 +1,54 @@
+meta {
+  name: Create New Concert
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/concerts
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "nom": "Test Concert API",
+    "date": "2025-12-25T20:00:00Z",
+    "lieu": "Salle de Test",
+    "style": "Rock",
+    "prix": 30.00,
+    "description": "Concert de test créé via l'API",
+    "artistesIds": [1, 2],
+    "capacite": 1000,
+    "statut": "planifie"
+  }
+}
+
+tests {
+  test("Status code is 201", function() {
+    expect(res.getStatus()).to.equal(201);
+  });
+  
+  test("Response is an object", function() {
+    expect(res.getBody()).to.be.an('object');
+  });
+  
+  test("Concert was created with correct data", function() {
+    const body = res.getBody();
+    expect(body.nom).to.equal("Test Concert API");
+    expect(body.lieu).to.equal("Salle de Test");
+    expect(body.style).to.equal("Rock");
+    expect(body.prix).to.equal(30.00);
+    expect(body.artistesIds).to.deep.equal([1, 2]);
+  });
+  
+  test("Concert has an ID", function() {
+    const body = res.getBody();
+    expect(body).to.have.property('id');
+    expect(body.id).to.be.a('number');
+  });
+}

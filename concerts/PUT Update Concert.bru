@@ -1,0 +1,51 @@
+meta {
+  name: Update Concert
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/concerts/1
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "nom": "Festival Rock Summer - Modifié",
+    "date": "2025-07-15T20:00:00Z",
+    "lieu": "Stade Olympique",
+    "style": "Rock",
+    "prix": 50.00,
+    "description": "Grande soirée rock avec les meilleurs artistes - Mise à jour",
+    "artistesIds": [1, 2, 3],
+    "capacite": 50000,
+    "statut": "planifie"
+  }
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Response is an object", function() {
+    expect(res.getBody()).to.be.an('object');
+  });
+  
+  test("Concert was updated with correct data", function() {
+    const body = res.getBody();
+    expect(body.nom).to.equal("Festival Rock Summer - Modifié");
+    expect(body.prix).to.equal(50.00);
+    expect(body.description).to.include("Mise à jour");
+  });
+  
+  test("Concert ID remains the same", function() {
+    const body = res.getBody();
+    expect(body.id).to.equal(1);
+  });
+}

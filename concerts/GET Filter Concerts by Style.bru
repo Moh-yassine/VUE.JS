@@ -1,0 +1,32 @@
+meta {
+  name: Filter Concerts by Style
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:3000/api/concerts?style=Rock
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Response is an array", function() {
+    expect(res.getBody()).to.be.an('array');
+  });
+  
+  test("All concerts have Rock style", function() {
+    const body = res.getBody();
+    body.forEach(concert => {
+      expect(concert.style).to.equal('Rock');
+    });
+  });
+}

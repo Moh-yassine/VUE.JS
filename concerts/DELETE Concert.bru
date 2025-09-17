@@ -1,0 +1,31 @@
+meta {
+  name: Delete Concert
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:3000/api/concerts/{{concertId}}
+  body: none
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+vars:pre-request {
+  concertId: 1
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Response contains success message", function() {
+    const body = res.getBody();
+    expect(body).to.have.property('message');
+    expect(body.message).to.include('supprimé');
+  });
+}

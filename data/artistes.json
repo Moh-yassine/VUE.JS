@@ -1,0 +1,125 @@
+{
+  "artistes": [
+    {
+      "id": 2,
+      "nom": "Electric Thunder",
+      "genre": "Rock",
+      "biographie": "Duo rock électrique spécialisé dans le rock indépendant et alternatif.",
+      "origine": "Londres, UK",
+      "membres": 2,
+      "albumsCount": 2,
+      "siteWeb": "https://www.electricthunder.co.uk",
+      "image": "electric-thunder.jpg"
+    },
+    {
+      "id": 3,
+      "nom": "Mountain Storm",
+      "genre": "Rock",
+      "biographie": "Groupe de rock progressif avec des influences folk et blues.",
+      "origine": "Nashville, USA",
+      "membres": 5,
+      "albumsCount": 4,
+      "siteWeb": "https://www.mountainstorm.com",
+      "image": "mountain-storm.jpg"
+    },
+    {
+      "id": 4,
+      "nom": "Sophie Martinez Quartet",
+      "genre": "Jazz",
+      "biographie": "Pianiste et compositrice de jazz moderne avec une approche contemporaine du jazz traditionnel.",
+      "origine": "New York, USA",
+      "membres": 5,
+      "albumsCount": 5,
+      "siteWeb": "https://www.sophiemartinez.com",
+      "image": "sophie-martinez.jpg"
+    },
+    {
+      "id": 5,
+      "nom": "Blue Moon Collective",
+      "genre": "Jazz",
+      "biographie": "Collectif de musiciens jazz explorant les frontières entre jazz, blues et soul.",
+      "origine": "La Nouvelle-Orléans, USA",
+      "membres": 6,
+      "albumsCount": 3,
+      "siteWeb": "https://www.bluemooncollective.com",
+      "image": "blue-moon.jpg"
+    },
+    {
+      "id": 6,
+      "nom": "DJ Cyber Nova",
+      "genre": "Electro",
+      "biographie": "DJ et producteur spécialisé dans l'electro house et la techno progressive.",
+      "origine": "Berlin, Allemagne",
+      "membres": 1,
+      "albumsCount": 2,
+      "siteWeb": "https://www.cybernova.de",
+      "image": "cyber-nova.jpg"
+    },
+    {
+      "id": 7,
+      "nom": "Neon Pulse",
+      "genre": "Electro",
+      "biographie": "Duo d'artistes électro créant des ambiances futuristes avec des synthés vintage.",
+      "origine": "Tokyo, Japon",
+      "membres": 2,
+      "albumsCount": 4,
+      "siteWeb": "https://www.neonpulse.jp",
+      "image": "neon-pulse.jpg"
+    },
+    {
+      "id": 8,
+      "nom": "Bass Revolution",
+      "genre": "Electro",
+      "biographie": "Collectif d'artistes bass music, dubstep et drum'n'bass.",
+      "origine": "Londres, UK",
+      "membres": 3,
+      "albumsCount": 1,
+      "siteWeb": "https://www.bassrevolution.co.uk",
+      "image": "bass-revolution.jpg"
+    },
+    {
+      "id": 9,
+      "nom": "Pop Stars United",
+      "genre": "Pop",
+      "biographie": "Groupe pop international avec des influences modernes et des mélodies entraînantes.",
+      "origine": "Los Angeles, USA",
+      "membres": 4,
+      "albumsCount": 6,
+      "siteWeb": "https://www.popstarsunited.com",
+      "image": "pop-stars.jpg"
+    },
+    {
+      "id": 10,
+      "nom": "Melody Makers",
+      "genre": "Pop",
+      "biographie": "Duo pop acoustique spécialisé dans les ballades romantiques et les chansons d'amour.",
+      "origine": "Toronto, Canada",
+      "membres": 2,
+      "albumsCount": 3,
+      "siteWeb": "https://www.melodymakers.ca",
+      "image": "melody-makers.jpg"
+    },
+    {
+      "id": 11,
+      "nom": "Orchestre Symphonique de Paris",
+      "genre": "Classique",
+      "biographie": "Orchestre symphonique de renommée internationale, interprétant les plus grandes œuvres classiques.",
+      "origine": "Paris, France",
+      "membres": 80,
+      "albumsCount": 25,
+      "siteWeb": "https://www.orchestre-symphonique-paris.fr",
+      "image": "orchestre-paris.jpg"
+    },
+    {
+      "id": 12,
+      "nom": "Piano Virtuoso",
+      "genre": "Classique",
+      "biographie": "Pianiste virtuose spécialisé dans l'interprétation des œuvres de Chopin et Liszt.",
+      "origine": "Vienne, Autriche",
+      "membres": 1,
+      "albumsCount": 8,
+      "siteWeb": "https://www.pianovirtuoso.at",
+      "image": "piano-virtuoso.jpg"
+    }
+  ]
+}

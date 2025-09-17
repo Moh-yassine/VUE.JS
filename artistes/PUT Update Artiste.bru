@@ -1,0 +1,50 @@
+meta {
+  name: Update Artiste
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/artistes/1
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "nom": "Les Rockers Fous - Modifié",
+    "genre": "Rock",
+    "biographie": "Groupe de rock français formé en 2015, connu pour ses concerts énergiques et ses guitares puissantes. - Mise à jour via API",
+    "origine": "Paris, France",
+    "membres": 4,
+    "albumsCount": 4,
+    "siteWeb": "https://www.lesrockersfous.com",
+    "image": "rockers-fous.jpg"
+  }
+}
+
+tests {
+  test("Status code is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  
+  test("Response is an object", function() {
+    expect(res.getBody()).to.be.an('object');
+  });
+  
+  test("Artiste was updated with correct data", function() {
+    const body = res.getBody();
+    expect(body.nom).to.equal("Les Rockers Fous - Modifié");
+    expect(body.albumsCount).to.equal(4);
+    expect(body.biographie).to.include("Mise à jour via API");
+  });
+  
+  test("Artiste ID remains the same", function() {
+    const body = res.getBody();
+    expect(body.id).to.equal(1);
+  });
+}

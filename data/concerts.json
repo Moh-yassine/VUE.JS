@@ -1,0 +1,78 @@
+{
+  "concerts": [
+    {
+      "id": 1,
+      "nom": "Festival Rock Summer",
+      "date": "2025-07-15T20:00:00Z",
+      "lieu": "Stade Olympique",
+      "style": "Rock",
+      "prix": 45.5,
+      "description": "Grande soirée rock avec les meilleurs artistes",
+      "artistesIds": [
+        1,
+        2,
+        3
+      ],
+      "capacite": 50000,
+      "statut": "planifie"
+    },
+    {
+      "id": 3,
+      "nom": "Electro Beach Party",
+      "date": "2025-08-10T22:00:00Z",
+      "lieu": "Plage des Sables d'Or",
+      "style": "Electro",
+      "prix": 35,
+      "description": "Rave party sur la plage jusqu'au lever du soleil",
+      "artistesIds": [
+        6,
+        7,
+        8
+      ],
+      "capacite": 5000,
+      "statut": "planifie"
+    },
+    {
+      "id": 4,
+      "nom": "Pop Sensation Live",
+      "date": "2025-09-05T20:30:00Z",
+      "lieu": "Arena Pop",
+      "style": "Pop",
+      "prix": 55,
+      "description": "Concert pop avec les plus grandes stars",
+      "artistesIds": [
+        9,
+        10
+      ],
+      "capacite": 15000,
+      "statut": "planifie"
+    },
+    {
+      "id": 5,
+      "nom": "Classical Symphony",
+      "date": "2025-10-12T19:00:00.000Z",
+      "lieu": "Opéra National",
+      "style": "Classique",
+      "prix": 40,
+      "description": "Concert de musique classique avec orchestre symphonique",
+      "artistesIds": [
+        11,
+        12
+      ],
+      "capacite": 2000,
+      "statut": "planifie"
+    },
+    {
+      "id": 6,
+      "nom": "Classical ",
+      "date": "2025-09-28T07:54:00.000Z",
+      "lieu": "Opéra",
+      "style": "Classique",
+      "prix": 24,
+      "description": "",
+      "artistesIds": [],
+      "capacite": 2345678,
+      "statut": "planifie"
+    }
+  ]
+}
